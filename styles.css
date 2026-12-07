@@ -1,0 +1,43 @@
+h1 {
+    color: rgb(74, 64, 56);
+}
+.card {
+    background-color: rgb(255, 244, 229);
+    text-align: center;
+}
+.card p {
+    color: rgb(0, 111, 246);
+}
+[href] {
+    color: rgb(74, 64, 56);
+}
+.aura {
+    display: inline-block;
+    width: 350;
+}
+h3 {
+    color: blue;
+}
+span {
+    color: blue;
+}
+h5 {
+    color: blue;
+}
+h4{
+    color: black;
+}
+.content {
+    background-color: rgb(255, 244, 229 );
+    
+}
+.content p {
+    color: rgb(74, 64, 56);
+    font-size:larger
+}
+.content h3 {
+    color: rgb(74, 64, 56);
+}
+.vip [href] {
+    color: blue;
+}
